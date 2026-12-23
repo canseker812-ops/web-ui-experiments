@@ -1,12 +1,12 @@
 # HTML ve CSS çalışmaları
 
-| Proje | İçerik |
-| --- | --- |
-| [Travel Cards](travel-cards/index.html) | Seyahat kartları, kapak görseli ve CSS ile sayfa düzeni |
-| [Museum Gallery](museum-gallery/index.html) | Altı müzenin tanıtımı ve eser görselleri |
+Bu depoda iki bağımsız web projesi bulunur. Her birini kendi klasöründeki `index.html` dosyasını tarayıcıda açarak inceleyebilirsiniz.
 
-## Yerel önizleme
+| Proje | İçerik | Başlangıç |
+| --- | --- | --- |
+| [Travel Cards](travel-cards/README.md) | Kapak görseli, gezinme menüsü ve üç seyahat kartı | [HTML](travel-cards/index.html) |
+| [Museum Gallery](museum-gallery/README.md) | Altı müze, adres bilgileri ve 24 eser görseli | [HTML](museum-gallery/index.html) |
 
-Depoyu indirip açın. İncelemek istediğiniz projenin klasöründeki `index.html` dosyasını tarayıcıda açın. Kurulum gerekmez.
+## Yerel kullanım
 
-Her proje kendi görsellerini `images/` altında tutar. Müze sayfalarındaki üst görsele tıklayarak galeriye dönebilirsiniz.
+Depoyu ZIP olarak indirip arşivden çıkarın. Sayfalar göreli yollar kullandığı için görselleri ilgili proje klasöründe tutun. Derleme veya paket kurulumu gerekmez.
