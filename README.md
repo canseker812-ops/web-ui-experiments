@@ -1,10 +1,12 @@
 # HTML ve CSS çalışmaları
 
-İki bağımsız web arayüzü içerir. Depoyu indirdikten sonra ilgili HTML dosyasını tarayıcıda açın.
-
-| Çalışma | Başlangıç dosyası |
+| Proje | İçerik |
 | --- | --- |
-| Sayfa düzeni ve gezinme | [Lab 04](html_css/ch04-proj3.html) |
-| Müze ve galeri sayfaları | [Müze dizini](html_css_odev1/Main.html) |
+| [Travel Cards](travel-cards/index.html) | Seyahat kartları, kapak görseli ve CSS ile sayfa düzeni |
+| [Museum Gallery](museum-gallery/index.html) | Altı müzenin tanıtımı ve eser görselleri |
 
-Görseller ve stil dosyaları göreli yollarla yüklenir. Bir örneği taşırken klasörün tamamını birlikte kopyalayın.
+## Yerel önizleme
+
+Depoyu indirip açın. İncelemek istediğiniz projenin klasöründeki `index.html` dosyasını tarayıcıda açın. Kurulum gerekmez.
+
+Her proje kendi görsellerini `images/` altında tutar. Müze sayfalarındaki üst görsele tıklayarak galeriye dönebilirsiniz.
